@@ -1,0 +1,23 @@
+{
+  "run_name": "intention_tuned",
+  "params": {
+    "model": "TabularInformer",
+    "hidden_dim": 96,
+    "n_layers": 3,
+    "ffn_dim": 192,
+    "alpha": 0.005,
+    "lr": 0.0005,
+    "epochs": 80,
+    "n_parameters": 426629
+  },
+  "metrics": {
+    "train_loss": 0.00010689052927773446,
+    "test_acc": 0.66,
+    "final_accuracy": 0.66,
+    "final_auc": 0.727,
+    "best_accuracy": 0.735,
+    "best_auc": 0.7881000000000002
+  },
+  "start_time": 1775135824.597527,
+  "duration": 39.99849200248718
+}

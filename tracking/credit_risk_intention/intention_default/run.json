@@ -1,0 +1,23 @@
+{
+  "run_name": "intention_default",
+  "params": {
+    "model": "TabularInformer",
+    "hidden_dim": 64,
+    "n_layers": 2,
+    "ffn_dim": 128,
+    "alpha": 0.01,
+    "lr": 0.001,
+    "epochs": 50,
+    "n_parameters": 158660
+  },
+  "metrics": {
+    "train_loss": 0.0020865017035976052,
+    "test_acc": 0.685,
+    "final_accuracy": 0.685,
+    "final_auc": 0.7471,
+    "best_accuracy": 0.71,
+    "best_auc": 0.7756
+  },
+  "start_time": 1775135802.0724192,
+  "duration": 11.889915704727173
+}

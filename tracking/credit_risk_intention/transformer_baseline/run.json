@@ -1,0 +1,23 @@
+{
+  "run_name": "transformer_baseline",
+  "params": {
+    "model": "TabularTransformer",
+    "hidden_dim": 64,
+    "n_layers": 2,
+    "ffn_dim": 128,
+    "n_heads": 4,
+    "lr": 0.001,
+    "epochs": 50,
+    "n_parameters": 158658
+  },
+  "metrics": {
+    "train_loss": 0.0529851783812046,
+    "test_acc": 0.645,
+    "final_accuracy": 0.645,
+    "final_auc": 0.7257,
+    "best_accuracy": 0.73,
+    "best_auc": 0.8075
+  },
+  "start_time": 1775135813.9667552,
+  "duration": 10.626154899597168
+}
